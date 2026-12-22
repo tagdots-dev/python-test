@@ -28,7 +28,7 @@ dependencies = [
   "psutil>=7.2.0",
   "pydantic>=2.13.0",
   "requests>=2.34.0",
-  "starlette[full]>=1.6.0"
+  "starlette[full]>=1.6.0",
 ]
 urls.Changelog = "https://github.com/tagdots-dev/pkg-15903/blob/main/CHANGELOG.md"
 urls.Documentation = "https://github.com/tagdots-dev/pkg-15903/blob/main/README.md"
@@ -134,7 +134,7 @@ choices = [
   { value = "test", name = "test: Adding/fixing tests" },
   { value = "perf", name = "perf: Performance improvements" },
   { value = "refactor", name = "refactor: Code refactoring" },
-  { value = "dep", name = "dep: Dependency updates" }
+  { value = "dep", name = "dep: Dependency updates" },
 ]
 
 [[tool.commitizen.customize.questions]]
